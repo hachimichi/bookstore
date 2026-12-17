@@ -13,7 +13,7 @@ $books = [
     <title>Bookstore</title>
 </head>
 <body>
-    <h1>Website Bookstore</h1>
+    <h1>Website Bookstore - CI/CD Thanh Cong</h1>
     <h2>Danh sách sách</h2>
 
     <table border="1" cellpadding="10">
